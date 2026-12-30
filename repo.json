@@ -9,15 +9,23 @@
       "bundleIdentifier": "com.personal.brisaRD",
       "developerName": "x4rturox",
       "iconURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/icon.png",
-      "versionDate": "2026-12-30T20:25:14Z",
-      "versionDescription": "Iconos y colores para los modos claro y oscuro.",
-      "version": "1.2",
-      "date": "2026-12-30T20:25:14Z",
-      "size": 2382411,
-      "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/TaPagao-1.2-sin-firma.ipa",
+      "versionDate": "2026-12-30T20:48:00Z",
+      "versionDescription": "Servicios, catálogo e historial por período. Los pagos externos se registran manualmente.",
+      "version": "1.3",
+      "date": "2026-12-30T20:48:00Z",
+      "size": 2475195,
+      "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/TaPagao-1.3-sin-firma.ipa",
       "minOSVersion": "17.0",
-      "localizedDescription": "Registra tus ingresos y gastos en el iPhone. Requiere firma.",
+      "localizedDescription": "Servicios, catálogo e historial por período. Los pagos externos se registran manualmente.",
       "versions": [
+        {
+          "version": "1.3",
+          "date": "2026-12-30T20:48:00Z",
+          "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/TaPagao-1.3-sin-firma.ipa",
+          "size": 2475195,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Servicios, catálogo e historial por período. Los pagos externos se registran manualmente."
+        },
         {
           "version": "1.2",
           "date": "2026-12-30T20:25:14Z",
@@ -25,8 +33,40 @@
           "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/TaPagao-1.2-sin-firma.ipa",
           "minOSVersion": "17.0",
           "localizedDescription": "Iconos y colores para los modos claro y oscuro."
+        },
+        {
+          "version": "1.1",
+          "date": "2026-12-30T06:21:00Z",
+          "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/TaPagao-1.1-sin-firma.ipa",
+          "size": 108809,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Registro financiero y Apple Pay."
         }
       ]
+    },
+    {
+      "name": "TP Maestra",
+      "bundleIdentifier": "com.personal.brisaRD.maestra",
+      "developerName": "x4rturox",
+      "iconURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/admin.png",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "date": "2026-12-30T20:56:00Z",
+          "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/Maestra-1.3.1.ipa",
+          "size": 2352697,
+          "minOSVersion": "17.0",
+          "localizedDescription": "Inicio de sesión local y bloqueo al pasar a segundo plano. Publicar requiere autorización de GitHub."
+        }
+      ],
+      "version": "1.3.1",
+      "date": "2026-12-30T20:56:00Z",
+      "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/Maestra-1.3.1.ipa",
+      "size": 2352697,
+      "minOSVersion": "17.0",
+      "localizedDescription": "Inicio de sesión local y bloqueo al pasar a segundo plano. Publicar requiere autorización de GitHub.",
+      "versionDate": "2026-12-30T20:56:00Z",
+      "versionDescription": "Inicio de sesión local y bloqueo al pasar a segundo plano. Publicar requiere autorización de GitHub."
     }
   ],
   "news": []
