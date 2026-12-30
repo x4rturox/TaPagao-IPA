@@ -131,6 +131,30 @@
       "localizedDescription": "Configura enlaces públicos de pago autorizados por entidad y método.",
       "versionDate": "2026-12-30T21:19:49Z",
       "versionDescription": "Configura enlaces públicos de pago autorizados por entidad y método."
+    },
+    {
+      "name": "Ta’Pagao Prueba",
+      "bundleIdentifier": "com.personal.brisaRD.prueba",
+      "developerName": "Luis Arturo Vargas",
+      "iconURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/icon.png",
+      "versions": [
+        {
+          "version": "1.8.1",
+          "date": "2026-12-30T22:08:32Z",
+          "minOSVersion": "17.0",
+          "size": 4001907,
+          "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/prueba.ipa",
+          "localizedDescription": "Prueba de 30 minutos desde la primera apertura. Al vencer, solo queda disponible el contacto por WhatsApp."
+        }
+      ],
+      "versionDate": "2026-12-30T22:08:32Z",
+      "versionDescription": "Prueba de 30 minutos desde la primera apertura. Al vencer, solo queda disponible el contacto por WhatsApp.",
+      "version": "1.8.1",
+      "date": "2026-12-30T22:08:32Z",
+      "minOSVersion": "17.0",
+      "size": 4001907,
+      "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/prueba.ipa",
+      "localizedDescription": "Prueba de 30 minutos desde la primera apertura. Al vencer, solo queda disponible el contacto por WhatsApp."
     }
   ],
   "news": []
