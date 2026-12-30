@@ -9,15 +9,23 @@
       "bundleIdentifier": "com.personal.brisaRD",
       "developerName": "x4rturox",
       "iconURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/icon.png",
-      "versionDate": "2026-12-30T20:48:00Z",
-      "versionDescription": "Servicios, catálogo e historial por período. Los pagos externos se registran manualmente.",
-      "version": "1.3",
-      "date": "2026-12-30T20:48:00Z",
-      "size": 2475195,
-      "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/TaPagao-1.3-sin-firma.ipa",
+      "versionDate": "2026-12-30T21:07:37Z",
+      "versionDescription": "Pagar servicios permite revisar facturas y abrir enlaces externos cuando la empresa los habilite. Sin confirmación automática.",
+      "version": "1.4",
+      "date": "2026-12-30T21:07:37Z",
+      "size": 2499276,
+      "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/TaPagao-1.4-sin-firma.ipa",
       "minOSVersion": "17.0",
-      "localizedDescription": "Servicios, catálogo e historial por período. Los pagos externos se registran manualmente.",
+      "localizedDescription": "Pagar servicios permite revisar facturas y abrir enlaces externos cuando la empresa los habilite. Sin confirmación automática.",
       "versions": [
+        {
+          "version": "1.4",
+          "date": "2026-12-30T21:07:37Z",
+          "size": 2499276,
+          "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/TaPagao-1.4-sin-firma.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Pagar servicios permite revisar facturas y abrir enlaces externos cuando la empresa los habilite. Sin confirmación automática."
+        },
         {
           "version": "1.3",
           "date": "2026-12-30T20:48:00Z",
@@ -51,6 +59,14 @@
       "iconURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/admin.png",
       "versions": [
         {
+          "version": "1.4",
+          "date": "2026-12-30T21:07:38Z",
+          "size": 2374781,
+          "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/Maestra-1.4.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Configura enlaces públicos de pago autorizados por entidad y método."
+        },
+        {
           "version": "1.3.1",
           "date": "2026-12-30T20:56:00Z",
           "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/Maestra-1.3.1.ipa",
@@ -59,14 +75,14 @@
           "localizedDescription": "Inicio de sesión local y bloqueo al pasar a segundo plano. Publicar requiere autorización de GitHub."
         }
       ],
-      "version": "1.3.1",
-      "date": "2026-12-30T20:56:00Z",
-      "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/Maestra-1.3.1.ipa",
-      "size": 2352697,
+      "version": "1.4",
+      "date": "2026-12-30T21:07:38Z",
+      "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/Maestra-1.4.ipa",
+      "size": 2374781,
       "minOSVersion": "17.0",
-      "localizedDescription": "Inicio de sesión local y bloqueo al pasar a segundo plano. Publicar requiere autorización de GitHub.",
-      "versionDate": "2026-12-30T20:56:00Z",
-      "versionDescription": "Inicio de sesión local y bloqueo al pasar a segundo plano. Publicar requiere autorización de GitHub."
+      "localizedDescription": "Configura enlaces públicos de pago autorizados por entidad y método.",
+      "versionDate": "2026-12-30T21:07:38Z",
+      "versionDescription": "Configura enlaces públicos de pago autorizados por entidad y método."
     }
   ],
   "news": []
