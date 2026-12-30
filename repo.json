@@ -1,0 +1,33 @@
+{
+  "name": "Ta’Pagao",
+  "identifier": "com.x4rturox.tapagao.source",
+  "sourceURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/repo.json",
+  "iconURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/icon.png",
+  "apps": [
+    {
+      "name": "Ta’Pagao",
+      "bundleIdentifier": "com.personal.brisaRD",
+      "developerName": "x4rturox",
+      "iconURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/icon.png",
+      "versionDate": "2026-12-30T20:25:14Z",
+      "versionDescription": "Iconos y colores para los modos claro y oscuro.",
+      "version": "1.2",
+      "date": "2026-12-30T20:25:14Z",
+      "size": 2382411,
+      "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/TaPagao-1.2-sin-firma.ipa",
+      "minOSVersion": "17.0",
+      "localizedDescription": "Registra tus ingresos y gastos en el iPhone. Requiere firma.",
+      "versions": [
+        {
+          "version": "1.2",
+          "date": "2026-12-30T20:25:14Z",
+          "size": 2382411,
+          "downloadURL": "https://raw.githubusercontent.com/x4rturox/TaPagao-IPA/main/TaPagao-1.2-sin-firma.ipa",
+          "minOSVersion": "17.0",
+          "localizedDescription": "Iconos y colores para los modos claro y oscuro."
+        }
+      ]
+    }
+  ],
+  "news": []
+}
